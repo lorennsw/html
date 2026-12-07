@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>67</title>
+    <!--  simplemente el titulo de la pagina  -->
+    <style>
+        table, th, td {
+            border: 1px solid black;
+        }
+    </style>
+
+<!--
+
+table= es el campo donde se va a mostrar una tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea  
+
+    style= es el campo donde se va a mostrar un estilo de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+ 
+    border= es el campo donde se va a mostrar un borde de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+
+-->
+
+</head>
+<body>
+    <h1> Hola </h1>
+
+    <!--  texto  -->    
+
+    <hr> 
+    <p>hola mi gente</p>
+    <!-- pija gorda -->
+     <h4> como estan</h4>
+    <p>Goku es <span style="color: red;">GOD</span>, coscu es malardo</p>
+    <p> vida cristo rey 
+        <br>
+    <br> papi</p>
+
+    <!----------- URLS ------------->
+
+    <a href="https://www.youtube.com/watch?v=MJkdaVFHrto">Video de HTML</a>
+    
+    <!--
+    
+    <a href="URL AQUI">Texto del enlace</a>
+
+    -->
+
+    <!----------- URLS APARTE ------------->
+    
+    <BR><BR>
+    <a target="_blank" href="https://www.youtube.com/watch?v=MJkdaVFHrto">Video de HTML EN NUEVA PESTAÑA</a>
+    
+    <!--
+    
+    <a target="_blank" href="URL AQUI">Texto del enlace</a>
+    _blank= abre el enlace en una nueva pestaña
+    href= es la url a donde se va a dirigir el enlace
+
+    -->
+    <!----------- Imagenes ------------->
+
+    <br><br>
+    <img src="enzito.jpg" width="200" height="200" alt="enzito"/>
+    
+    <!--  
+    
+    img= es el campo donde se va a mostrar una imagen
+
+        src para poner imagenes
+    
+        width es el ancho de la imagen
+    
+        height es el alto de la imagen 
+    
+        alt es el texto alternativo de la imagen, en caso de que no se pueda cargar la imagen
+    
+    -->
+
+<!-----------Envio de datos------------->
+
+    <form action="/formulario" method="post">
+    
+    <!-- 
+        
+    action= la url de donde se va a enviar
+
+    Method= el metodo de envio de datos, puede ser get o post
+
+        get= se envia en la url
+
+        post= se envia en el body del request 
+    
+    -->
+    <!-----------INPUTS Y LABELS-------------->
+
+        <label for="te caigo bien?"> te caigo bien?</label>
+        <input value="Si" type="text" id="te caigo bien?" name="te caigo bien? " placeholder="Si..." />
+        <br><br>
+        <label> Te caigo bien?</label>
+        <label for="check">Si</label>
+        <input type="checkbox" id="check" name="check" />
+        <br><br>
+        <label> te caigo bien?</label>
+        <label for="si"> si</label>
+                <input type="radio" id="si" name="cacona" value="si"/>
+        <label for="no"> no</label>
+                <input type="radio" id="no" name="cacona" value="no"/>
+        <br><br>
+        <label for="file"> mandate algo pibe </label>
+        <input type="file" id="file" name="file"/>
+        <br><br>
+        <label for="comentario"> Comentario</label>
+        <textarea cols="50" rows="10" id="comentario" name="comentario" placeholder="Escribe tu Comentario">Este es mi comentario</textarea>
+        <br><br>
+        <label for="tequieropibe"> te quiero pibe</label>
+        <input type="submit" id="tequieropibe" name="tequieropibe" value="mandalo"/>
+
+        <br><br>
+
+        <button type="button">boton</button>
+
+        <br><br>
+        <button type="submit">Enviar</button>
+
+        <br><br>
+        <button type="reset">Reset</button>
+
+        <br><br>
+        <button type="button" onclick="alert('enzocerobulto')"><img src="enzito.jpg" width="100" height="100" alt="enzito"/> <br>tipo boton<br>con alert onclick</button> 
+    
+    <!--
+    
+    label= es el texto que se va a mostrar al lado del input
+
+    input= es el campo donde se va a escribir el texto, puede ser de diferentes tipos, como text, checkbox, radio, file, submit, etc.
+        type= es el tipo de input, puede ser text, checkbox, radio, file, submit, etc.
+
+            submit= es el boton que se va a mostrar para enviar el formulario
+    
+            text= es el campo donde se va a escribir el texto
+    
+            checkbox= es el campo donde se va a seleccionar una opcion
+    
+            radio= es el campo donde se va a seleccionar una opcion de un grupo
+    
+            file= es el campo donde se va a seleccionar un archivo
+        
+        id= es el id del input, debe ser unico en la pagina
+    
+        name= es el nombre del input, debe ser unico en la pagina, con esto al ser enviado el formulario, la base de datos va a recibir el valor del input con ese nombre
+    
+        value= es el valor del input, es el valor que se va a enviar al servidor, es diferente al placeholder, que es el texto que se va a mostrar en el input cuando este vacio
+
+    button= es el boton que se va a mostrar para enviar el formulario, puede ser de diferentes tipos, como submit, reset, button, etc.
+        
+        button= es el boton que se va a mostrar para enviar el formulario, puede ser de diferentes tipos, como submit, reset, button, etc.
+
+        submit= es el boton que se va a mostrar para enviar el formulario, puede ser de diferentes tipos, como submit, reset, button, etc.
+
+        reset= es el boton que se va a mostrar para enviar el formulario, puede ser de diferentes tipos, como submit, reset, button, etc.
+
+        img= es el campo donde se va a mostrar una imagen, pero aca se puede mostrar como un boton, ya que se puede poner un evento onclick para que haga algo cuando se haga click en la imagen
+            src= es la url de la imagen que se va a mostrar
+        
+            onclick= es el evento que se va a ejecutar cuando se haga click en el boton, en este caso se va a mostrar un alert con el texto "enzocerobulto"
+
+    textarea= es el campo donde se va a escribir un texto largo, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+
+    -->
+    
+    </form>
+<br><br>
+
+    <!-- UL ES LISTA NO ORDENADA -->
+
+    <ul>
+        <li>Enzo</li>
+        <li>Coscu</li>
+        <li>Goku</li>
+    </ul>
+
+    <!--
+    ul= es el campo donde se va a mostrar una lista no ordenada, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+    no tiene numeros, solo puntos, a diferencia del ol que tiene numeros
+    li= es el campo donde se va a mostrar un item de la lista, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+    -->
+    
+        <!-- OL ES LISTA ORDENADA -->
+
+    <ol>
+        <li>Enzo</li>
+        <li>Coscu</li>
+        <li>Goku</li>
+        <li>
+            <ol style="list-style-type:lower-alpha">
+                <li>Enzo</li>
+                <li>Coscu</li>
+                <li>Goku</li>
+                <li><a href="https://www.youtube.com/watch?v=MJkdaVFHrto" target="_blank">Ver Video</a></li>
+            </ol>
+        </li>
+    </ol>
+
+    <!--
+    ol= es el campo donde se va a mostrar una lista ordenada, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+    tiene numeros, a diferencia del ul que no tiene numeros, solo puntos, se pueden asignar valores a los numeros, por ejemplo, si se quiere que la lista empiece en el numero 5, se puede poner <ol value="5">, y la lista va a empezar en el numero 5
+    li= es el campo donde se va a mostrar un item de la lista, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+    con style= se puede cambiar el estilo de la lista, por ejemplo, si se quiere que la lista tenga letras en lugar de numeros, se puede poner <ol style="list-style-type:lower-alpha">, y la lista va a tener letras en lugar de numeros
+    -->
+
+    <table style="width:500px;">
+        
+        <thead> 
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+                <th>Comprar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td for="compra">Enzo</td>
+                <td for="compra">100$</td>
+                <td><button value="Enzo" id="compra" name="compra" onclick="alert('Comprado!')">Comprar</button></td>
+            </tr>
+            <tr>
+                <td for="compra">Coscu</td>
+                <td for="compra">200$</td>
+                <td><button value="Coscu" id="compra" name="compra" onclick="alert('Comprado!')">Comprar</button></td>
+            </tr>
+            <tr>
+                <td for="compra">Goku</td>
+                <td for="compra">300$</td>
+                <td><button value="Goku" id="compra" name="compra" onclick="alert('Comprado!')">Comprar</button></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td for="compra">Total</td>
+                <td for="compra">600$</td>
+                <td value="Todos" id="compra" name="compra"><button onclick="alert('Comprado!')">Comprar Todo!</button></td>
+            </tr>
+    </table>
+<!--  
+    
+Aqui hicimos una tabla con nombres y precios, luego del precio hay un boton que dice comprar, cuando lo presionas, aparece un mensaje que dice COMPRADO!
+tr= es el campo donde se va a mostrar una fila de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+th= es el campo donde se va a mostrar un encabezado de la tabla, puede tener
+varias lineas, a diferencia del input que solo puede tener una linea
+td= es el campo donde se va a mostrar un dato de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+table= es el campo donde se va a mostrar una tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea  
+    style= es el campo donde se va a mostrar un estilo de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+        border= es el campo donde se va a mostrar un borde de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+        width= es el campo donde se va a mostrar un ancho de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+        height= es el campo donde se va a mostrar un alto de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+    thead= es el campo donde se va a mostrar un encabezado de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+    tbody= es el campo donde se va a mostrar un cuerpo de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+    tfoot= es el campo donde se va a mostrar un pie de la tabla, puede tener varias lineas, a diferencia del input que solo puede tener una linea
+
+-->
+<hr>
+<footer>
+    <a href="blog.html"><h1>Ir al blog</h1></a>
+</footer>
+
+</body>  
+</html>
